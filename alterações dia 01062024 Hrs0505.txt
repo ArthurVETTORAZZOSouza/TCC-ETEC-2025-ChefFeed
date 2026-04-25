@@ -1,0 +1,7 @@
+alterações dia 01/06/2024 Hrs:05:05
+
+tentativa de responsividade
+comentários feitos no "perfil.php" pararam de triplicar
+fotos de perfil certas na sidebar e nos comentários no "perfil.php"
+vídeo teste no index
+foi adicionado o "sobre.php"

@@ -1,0 +1,292 @@
+/* Importando Font - Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #e49217, #d53e23);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Animação Degradê */
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.card-item {
+    height: 100%; /* Garante que todos os cards tenham mesma altura */
+}
+
+.card-link {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-wrapper {
+    max-width: 1100px;
+    margin: 0 60px 35px;
+    padding: 20px 10px;
+    overflow: hidden;
+}
+
+.card-list .card-item {
+    list-style: none;
+}
+
+.card-list .card-item .card-link {
+    user-select: none;
+    display: block;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.05);
+    transition: 0.2s ease;
+}
+
+.card-list .card-item .card-link:active {
+    cursor: grabbing;
+}
+
+
+.card-list .card-item .card-link:hover {
+    border-color: #fbb758;
+}
+
+.card-list .card-link .card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Mostra a imagem inteira sem cortar */
+    object-position: center; /* Centraliza a imagem */
+    border-radius: 10px;
+}
+
+
+.card-list .card-link .badge{
+    color: #f0a753;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 16px 0 18px;
+    background: #fff4dd;
+    width: fit-content;
+    border-radius: 50px;
+}
+
+
+.card-list .card-link .badge.fullstack {
+    color: #f05353;
+    background: #ffdedd;
+}
+
+.card-list .card-link  .badge.mobile {
+    color: #53c1f0;
+    background: #ddffff;
+}
+
+.card-list .card-link  .badge.doc {
+    color: #f0a753;
+    background: #fff4dd;
+}
+
+.card-list .card-link .card-title{
+    font-size: 1.19rem;
+    color: #000;
+    font-weight: 600;
+}
+
+
+.card-wrapper .swiper-pagination-bullet {
+    height: 13px;
+    width: 13px;
+    opacity: 0.5;
+    background: #ffffff;
+}
+
+.card-wrapper .swiper-pagination-bullet-active {
+    opacity: 1;
+}
+
+.card-wrapper .swiper-slide-button{
+    color: #ffffff;
+    margin-top: -35px;  
+}
+
+
+.swiper-container {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.swiper-slide-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    color: #ffffff;
+    background: rgba(0,0,0,0.5);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.swiper-button-prev {
+    left: 10px;
+}
+
+.swiper-button-next {
+    right: 10px;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    color: white !important; 
+    width: 40px;
+    height: 40px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    transition: background 0.3s ease;
+}
+
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+    background: rgba(0,0,0,0.7);
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    font-size: 20px !important; 
+    font-weight: bold;
+}
+
+
+.about-container {
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    padding: 40px 28px 28px 28px;
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+
+.about-container header h1 {
+    margin: 0 0 18px 0;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.about-container main p {
+    margin: 16px 0;
+    font-size: 1.08rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+
+footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 0.98rem;
+    color: #ffe5c0;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+a {
+    color: #fff;
+    background: #d35400;
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    box-shadow: 0 2px 8px #ffd9b355;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    display: inline-block;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+a:hover,
+a:focus {
+    background: #e67e22;
+    color: #fffbe6;
+    box-shadow: 0 4px 16px #e67e2255;
+    text-decoration: none;
+}
+
+.swiper-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 768px) {
+    .card-wrapper {
+        margin: 0 10px 25px;
+    }
+    
+    .card-wrapper .swiper-slide-button {
+        display: none;
+    }
+
+    .swiper-slide-button {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-container {
+        padding: 18px 6vw 18px 6vw;
+        width: 95%;
+    }
+
+    .about-container header h1 {
+        font-size: 1.3rem;
+    }
+
+    .about-container main p {
+        font-size: 1rem;
+    }
+}

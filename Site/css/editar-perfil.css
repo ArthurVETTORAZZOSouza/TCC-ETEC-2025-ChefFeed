@@ -1,0 +1,331 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+
+    /* FUNDO DEGRADE */
+
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #e49217, #d53e23);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+}
+
+/* ANIMAÇÃO DO DEGRADE */
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* FIM DA ANIMAÇÃO DEGRADE */
+
+.container {
+    max-width: 800px;
+    max-height: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+
+}
+
+.header {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #444;
+}
+
+.content-wrapper {
+    display: flex;
+    min-height: 500px;
+}
+
+/* Menu Lateral */
+.sidebar {
+    width: 250px;
+    background-color: #f9f9f9;
+    border-right: 1px solid #eee;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-menu li {
+    border-bottom: 1px solid #eee;
+}
+
+.nav-menu li a {
+    display: block;
+    padding: 15px 20px;
+    color: #555;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+}
+
+.nav-menu li a.active {
+    background-color: #e0e0e0;
+    color: #000;
+    font-weight: bold;
+
+}
+
+/* Conteúdo Principal */
+.main-content {
+    flex: 1;
+    padding: 25px;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Estilos do Formulário */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+
+
+.btn-primary {
+    background: linear-gradient(to right, #ef4444, #f59e0b);
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(to right, #ef4444, #f59e0b);
+}
+
+.btn-default {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.btn-default:hover {
+    background-color: #e0e0e0;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    color: #856404;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-menu {
+        display: flex;
+        overflow-x: auto;
+    }
+
+    .nav-menu li {
+        border-bottom: none;
+        border-right: 1px solid #eee;
+        flex-shrink: 0;
+    }
+
+    .nav-menu li a.active {
+        border-left: none;
+        border-bottom: 3px solid #26B4FF;
+    }
+}
+
+@media (max-width: 900px) {
+    .container {
+        max-width: 98vw;
+        max-height: none;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .profile-pic {
+        width: 70px;
+        height: 70px;
+        margin-right: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 4px;
+    }
+
+    .container {
+        max-width: 100vw;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .header {
+        padding: 12px;
+    }
+
+    .main-content {
+        padding: 8px;
+    }
+
+    .profile-pic {
+        width: 50px;
+        height: 50px;
+        margin-right: 8px;
+    }
+
+    .form-control {
+        font-size: 15px;
+        padding: 8px 10px;
+    }
+
+    .btn,
+    .btn-primary,
+    .btn-default {
+        font-size: 15px;
+        padding: 8px 12px;
+    }
+
+    .alert {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 400px) {
+    .main-content {
+        padding: 2px;
+    }
+
+    .profile-pic {
+        width: 36px;
+        height: 36px;
+        margin-right: 4px;
+    }
+
+    .form-control {
+        font-size: 13px;
+        padding: 6px 6px;
+    }
+
+    .btn,
+    .btn-primary,
+    .btn-default {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+}
+
+/* Garante que imagens de perfil e quaisquer imagens do formulário sejam responsivas */
+.profile-pic,
+.form-group img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+
+/* Estilo para os campos de senha com ícone interno */
+.password-input-container {
+    position: relative;
+}
+
+.password-input-container .form-control {
+    padding-right: 40px;
+    /* Espaço para o ícone */
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+}
+
+.toggle-password:hover {
+    color: #333;
+}
+
+.password-input-container .form-control {
+    padding-right: 40px;
+    border-radius: 4px;
+    /* Mantém o border-radius original */
+}
+
+    

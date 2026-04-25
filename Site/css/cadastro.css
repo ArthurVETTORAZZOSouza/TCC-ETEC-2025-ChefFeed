@@ -1,0 +1,279 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background: linear-gradient(-45deg, #ee7752, #e73c7e, #e49217, #d53e23);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+	0% { background-position: 0% 50%; }
+	50% { background-position: 100% 50%; }
+	100% { background-position: 0% 50%; }
+}
+
+.form-container {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	width: 450px;
+	background-color: #fff;
+	padding: 32px;
+	border-radius: 8px;
+	box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+	font-weight: 500;
+	color: #1c1e21;
+	position: relative;
+	padding-bottom: 10px;
+	font-size: 24px;
+}
+
+.form-title::after {
+	content: '';
+	position: absolute;
+	width: 100px;
+	height: 3px;
+	border-radius: 30px;
+	left: 0;
+	bottom: 0;
+	background: linear-gradient(-45deg, #ee7752, #e73c7e, #e49217, #d53e23);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+}
+
+.input-box {
+	margin-bottom: 1rem;
+}
+
+.form-label {
+	font-size: 14px;
+	color: #606770;
+	font-weight: 500;
+	margin-bottom: 8px;
+	display: block;
+}
+
+.input-field {
+	display: flex;
+	align-items: center;
+	background-color: #fff;
+	border-radius: 8px;
+	box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+	border: 1px solid #ddd;
+}
+
+.input-field i {
+	padding: 0 10px;
+	color: #404044;
+}
+
+.form-control {
+	padding: 12px;
+	width: 100%;
+	border: none;
+	border-radius: 8px;
+	background: transparent;
+}
+
+.form-control:focus {
+	outline: none;
+	box-shadow: none;
+}
+
+.input-field:focus-within {
+	outline: 2px solid rgb(250, 167, 119);
+	border-color: transparent;
+}
+
+/* Botão de cadastro */
+.btn-submit {
+	background: linear-gradient(to right, #ef4444, #f59e0b);
+	border: none;
+	padding: 12px;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 500;
+	color: #ffffff;
+	cursor: pointer;
+	width: 100%; /* Ocupa toda a largura do formulário */
+	box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s ease;
+	margin-top: 16px; /* Espaçamento acima do botão */
+}
+
+.btn-submit:hover {
+	transform: translateY(-2px);
+	box-shadow: 0px 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.login-link {
+	text-align: center;
+	margin-top: 16px;
+}
+
+.login-text {
+	font-size: 14px;
+	color: #282828;
+}
+
+.login-anchor {
+	font-weight: 500;
+	color: #f59e0b;
+	text-decoration: none;
+}
+
+.login-anchor:hover {
+	color: #ef4444;
+}
+
+.alert {
+	padding: 12px;
+	border-radius: 8px;
+	margin-bottom: 16px;
+}
+
+.alert-danger {
+	background-color: #fee2e2;
+	color: #dc2626;
+	border: 1px solid #fca5a5;
+}
+
+.alert-success {
+	background-color: #dcfce7;
+	color: #16a34a;
+	border: 1px solid #86efac;
+}
+
+/* Estilos para os botões de gênero */
+.gender-options {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+.gender-option {
+    flex: 1;
+    min-width: 100px;
+}
+
+.gender-option input[type="radio"] {
+    display: none;
+}
+
+.gender-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    height: 100%;
+}
+
+.gender-label:hover {
+    background-color: #e5e7eb;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gender-option input[type="radio"]:checked + .gender-label {
+    background: linear-gradient(to right, #ef4444, #f59e0b);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 4px 6px rgba(239, 68, 68, 0.2);
+}
+
+.gender-label i {
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.gender-option input[type="radio"]:checked + .gender-label i {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Efeito de foco para acessibilidade */
+.gender-option input[type="radio"]:focus-visible + .gender-label {
+    outline: 2px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+/* Responsividade */
+@media screen and (max-width: 500px) {
+    .gender-options {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .gender-option {
+        min-width: 100%;
+    }
+}
+
+
+/* Responsividade para tablets */
+@media (max-width: 900px) {
+    .form-container {
+        width: 90vw;
+        padding: 24px;
+    }
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .form-container {
+        width: 100vw;
+        min-height: 100vh;
+        padding: 16px 4vw;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    .form-title {
+        font-size: 20px;
+    }
+    .input-box {
+        margin-bottom: 0.75rem;
+    }
+    .btn-submit {
+        font-size: 15px;
+        padding: 10px;
+    }
+    .gender-label {
+        font-size: 13px;
+        padding: 7px 8px;
+    }
+}
+
+/* Ajustes para telas muito pequenas (ex: iPhone SE) */
+@media (max-width: 400px) {
+    .form-container {
+        padding: 8px 2vw;
+    }
+    .form-title {
+        font-size: 17px;
+    }
+    .gender-label {
+        font-size: 12px;
+        padding: 6px 6px;
+    }
+}
